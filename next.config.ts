@@ -18,6 +18,7 @@ const config: NextConfig = {
   // The kit is written for the React Compiler (see vite.config.ts's lint rules).
   reactCompiler: true,
   poweredByHeader: false,
+  agentRules: false,
   // The root layout sits under [lang], so a URL no route matches gets app/global-not-found.tsx (a full page in the
   // visitor's language) instead of Next's own 404 outside the app.
   experimental: { globalNotFound: true, serverActions: { allowedOrigins: [siteHost] } },
