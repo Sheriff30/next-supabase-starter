@@ -1,0 +1,20 @@
+onlyBuiltDependencies:
+  - '@swc/core'
+  - esbuild
+overrides:
+  'axios': '^1.22.0'
+  'follow-redirects': '^1.16.2'
+  'es-toolkit': '^1.53.1'
+  'semver@7': '^7.8.6'
+  'nuqs>react-router': '-'
+  'nuqs>react-router-dom': '-'
+  '@radix-ui/react-direction': $@radix-ui/react-direction
+  vite@*: 'catalog:'
+catalog:
+  vite: npm:@voidzero-dev/vite-plus-core@1.2.0
+  vite-plus: 1.2.0
+peerDependencyRules:
+  allowAny:
+    - vite
+  allowedVersions:
+    vite: '*'
